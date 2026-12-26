@@ -1,0 +1,39 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Testing & Linters
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets & Environment Variables (keeps API keys off GitHub)
+.env
+.env.*
+!.env.example
+
+# Project Runtime Caches, Workspaces & Local Reports
+.cache/
+cache/
+workspaces/
+unified_campaign_plan*.json
+stage2_gap_report*.json
+stage3_*_report.json
+stage3_*_report.md
+stage4_*_certificate.json
+stage4_*_certificate.md
+stage4_*_ledger.csv
+email_dispatch_log.json
+workflow_*_diagram.png
+
+# Editor & OS Metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
