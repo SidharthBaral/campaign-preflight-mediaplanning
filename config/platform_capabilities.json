@@ -1,0 +1,37 @@
+{
+  "platforms": {
+    "GOOGLE:search": {
+      "supports_frequency_cap": false,
+      "reason_no_fcap": "Google Ads Search campaigns do not support impression frequency caps.",
+      "age_buckets": [[18, 24], [25, 34], [35, 44], [45, 54], [55, 64], [65, 100]]
+    },
+    "GOOGLE:video": {
+      "supports_frequency_cap": true,
+      "age_buckets": [[18, 24], [25, 34], [35, 44], [45, 54], [55, 64], [65, 100]]
+    },
+    "DV360:display": {
+      "supports_frequency_cap": true,
+      "age_buckets": [[18, 24], [25, 34], [35, 44], [45, 54], [55, 64], [65, 100]]
+    },
+    "DV360:ctv": {
+      "supports_frequency_cap": true,
+      "age_buckets": [[18, 24], [25, 34], [35, 44], [45, 54], [55, 64], [65, 100]]
+    },
+    "META:social": {
+      "supports_frequency_cap": false,
+      "supported_fcap_objectives": ["awareness", "reach", "engagement", "thruplay"],
+      "reason_no_fcap": "Meta Auction buys only support frequency caps when optimizing for Reach (Reservation supports Awareness/Engagement Reach or ThruPlay); Sales/Conversions objectives cannot enforce a frequency cap.",
+      "age_buckets": null
+    }
+  },
+  "geo_population_priors": {
+    "CA": 0.118,
+    "TX": 0.090,
+    "FL": 0.067,
+    "NY": 0.059,
+    "PA": 0.039,
+    "IL": 0.038,
+    "OH": 0.035,
+    "DEFAULT_STATE": 0.020
+  }
+}
