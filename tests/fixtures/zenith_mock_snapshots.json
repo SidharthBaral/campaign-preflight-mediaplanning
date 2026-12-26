@@ -1,0 +1,139 @@
+[
+  {
+    "platform": "GOOGLE",
+    "account_id": "GADS-882-104-9921",
+    "account_timezone": "America/New_York",
+    "currency": "USD",
+    "budget_basis": "gross",
+    "snapshot_timestamp": "2027-01-08T14:00:00Z",
+    "raw_entities": [
+      {
+        "line_id": "google_search",
+        "entity_path": "GOOGLE:Camp-ZF-FS27-google_search",
+        "entity_name": "ZF_FreshStart_Q1_google_search",
+        "status": "ACTIVE",
+        "channel": "search",
+        "buy_type": "Target CPA",
+        "bid_value_usd": 18.0,
+        "allocated_budget_usd": 60000.0,
+        "start_date": "2027-01-11",
+        "end_date": "2027-03-15",
+        "age_min": 25,
+        "age_max": 44,
+        "geo_inclusions": ["US"],
+        "geo_exclusions": ["AK", "HI"],
+        "landing_page_url": "https://www.zenithfoods.example/freshstart-v2",
+        "tracking": [{"type": "ga4", "tag_id": "purchase"}],
+        "audience_name": "Keywords: meal kit, fresh food delivery"
+      },
+      {
+        "line_id": "google_video",
+        "entity_path": "GOOGLE:Camp-ZF-FS27-google_video",
+        "entity_name": "ZF_FreshStart_Q1_google_video",
+        "status": "ACTIVE",
+        "channel": "video",
+        "buy_type": "Max CPV",
+        "bid_value_usd": 0.06,
+        "allocated_budget_usd": 70000.0,
+        "start_date": "2027-01-11",
+        "end_date": "2027-03-15",
+        "age_min": 25,
+        "age_max": 44,
+        "geo_inclusions": ["US"],
+        "geo_exclusions": ["AK", "HI"],
+        "frequency_cap": {"count": 3, "period": "day", "unit": "user"},
+        "landing_page_url": "https://www.zenithfoods.example/freshstart-v2",
+        "tracking": [{"type": "floodlight", "tag_id": "12345678"}],
+        "audience_name": "In-Market: Grocery"
+      }
+    ]
+  },
+  {
+    "platform": "DV360",
+    "account_id": "DV360-441092",
+    "account_timezone": "America/New_York",
+    "currency": "USD",
+    "budget_basis": "gross",
+    "snapshot_timestamp": "2027-01-08T14:05:00Z",
+    "raw_entities": [
+      {
+        "line_id": "dv360_display",
+        "entity_path": "DV360:IO-0142/LI-dv360_display",
+        "entity_name": "ZF_FreshStart_dv360_display",
+        "status": "ACTIVE",
+        "channel": "display",
+        "buy_type": "Max CPM",
+        "bid_value_usd": 6.5,
+        "allocated_budget_usd": 50000.0,
+        "start_date": "2027-01-11",
+        "end_date": "2027-03-15",
+        "age_min": 25,
+        "age_max": 44,
+        "geo_inclusions": ["US"],
+        "geo_exclusions": ["AK", "HI"],
+        "frequency_cap": {"count": 3, "period": "day", "unit": "user"},
+        "landing_page_url": "https://www.zenithfoods.example/freshstart-v2",
+        "tracking": [{"type": "floodlight", "tag_id": "12345678"}],
+        "audience_name": "In-Market: Grocery & Meal Kits"
+      },
+      {
+        "line_id": "dv360_ctv",
+        "entity_path": "DV360:IO-0142/LI-dv360_ctv",
+        "entity_name": "ZF_FreshStart_dv360_ctv",
+        "status": "PAUSED",
+        "channel": "ctv",
+        "buy_type": "CPM (fixed)",
+        "bid_value_usd": 28.0,
+        "allocated_budget_usd": 20000.0,
+        "start_date": "2027-01-11",
+        "end_date": "2027-03-15",
+        "age_min": 25,
+        "age_max": 44,
+        "geo_inclusions": ["US"],
+        "geo_exclusions": ["AK", "HI"],
+        "frequency_cap": {"count": 2, "period": "day", "unit": "household"},
+        "landing_page_url": "https://www.zenithfoods.example/freshstart-v2",
+        "tracking": [{"type": "vast", "tag_id": null}],
+        "audience_name": "Adults 25-44 Household"
+      }
+    ]
+  },
+  {
+    "platform": "META",
+    "account_id": "ACT-992837110",
+    "account_timezone": "America/New_York",
+    "currency": "USD",
+    "budget_basis": "gross",
+    "snapshot_timestamp": "2027-01-08T14:10:00Z",
+    "raw_entities": [
+      {
+        "line_id": "meta_social",
+        "entity_path": "META:Camp-ZF/AdSet-meta_social",
+        "entity_name": "ZF_FreshStart_meta_social",
+        "status": "ACTIVE",
+        "channel": "social",
+        "buy_type": "Auction (Lowest Cost)",
+        "allocated_budget_usd": 40000.0,
+        "start_date": "2027-01-11",
+        "end_date": "2027-03-15",
+        "age_min": 25,
+        "age_max": 54,
+        "geo_inclusions": ["US"],
+        "geo_exclusions": ["AK", "HI"],
+        "frequency_cap": {"count": 7, "period": "week", "unit": "user"},
+        "landing_page_url": "https://www.zenithfoods.example/freshstart-v2",
+        "tracking": [{"type": "meta_pixel", "tag_id": "99887766"}],
+        "audience_name": "LAL 1% Purchasers + Food Interests"
+      },
+      {
+        "entity_path": "META:Camp-ZF-Test-Promo/AdSet-Unmapped",
+        "entity_name": "ZF_Test_Promo_Unplanned_Boost",
+        "status": "ACTIVE",
+        "channel": "social",
+        "allocated_budget_usd": 2500.0,
+        "start_date": "2027-01-11",
+        "end_date": "2027-01-31"
+      }
+    ]
+  }
+]

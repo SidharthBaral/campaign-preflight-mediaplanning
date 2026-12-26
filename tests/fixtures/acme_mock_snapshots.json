@@ -1,0 +1,57 @@
+[
+  {
+    "platform": "GOOGLE",
+    "account_id": "GADS-771-409-1120",
+    "account_timezone": "America/New_York",
+    "currency": "USD",
+    "budget_basis": "gross",
+    "snapshot_timestamp": "2026-12-08T10:30:00Z",
+    "raw_entities": [
+      {
+        "line_id": "google_search",
+        "entity_path": "GOOGLE:Camp-ACME-Q4-google_search",
+        "entity_name": "ACME_Q4_Enterprise_google_search",
+        "status": "ACTIVE",
+        "channel": "search",
+        "buy_type": "Target CPA",
+        "allocated_budget_usd": 25000.0,
+        "start_date": "2026-12-10",
+        "end_date": "2027-01-15",
+        "geo_inclusions": ["US"],
+        "geo_exclusions": ["CA", "NY"],
+        "landing_page_url": null,
+        "tracking": [],
+        "audience_name": "Enterprise Cloud Decision Makers"
+      }
+    ]
+  },
+  {
+    "platform": "META",
+    "account_id": "ACT-550192834",
+    "account_timezone": "America/New_York",
+    "currency": "USD",
+    "budget_basis": "gross",
+    "snapshot_timestamp": "2026-12-08T10:35:00Z",
+    "raw_entities": [
+      {
+        "line_id": "meta_social",
+        "entity_path": "META:Camp-ACME-Q4/AdSet-meta_social",
+        "entity_name": "ACME_Q4_Enterprise_meta_social",
+        "status": "ACTIVE",
+        "channel": "social",
+        "buy_type": "Auction (Lowest Cost)",
+        "allocated_budget_usd": 35000.0,
+        "start_date": "2026-12-10",
+        "end_date": "2027-01-15",
+        "age_min": 25,
+        "age_max": 54,
+        "geo_inclusions": ["US"],
+        "geo_exclusions": [],
+        "frequency_cap": {"count": 7, "period": "week", "unit": "user"},
+        "landing_page_url": null,
+        "tracking": [],
+        "audience_name": "Broad Tech & Cloud Interests 25-54"
+      }
+    ]
+  }
+]
